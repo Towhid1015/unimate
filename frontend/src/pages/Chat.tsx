@@ -74,8 +74,13 @@ export default function Chat({ userId, onDeadlinesChanged }: { userId: string; o
   const decide = (action: "approve" | "edit" | "reject", change?: api.ProfileChange) =>
     guard(async () => show(await api.resume(threadId!, action, change)));
 
-  const newConversation = () => {
-    setThreadId(null); saveThread(null); setMessages([]); setPending(null); setError("");
+  const clearChat = () => {
+    setThreadId(null);
+    saveThread(null);
+    setMessages([]);
+    setPending(null);
+    setInput("");
+    setError("");
   };
 
   const locked = busy || pending !== null;
@@ -99,7 +104,9 @@ export default function Chat({ userId, onDeadlinesChanged }: { userId: string; o
         <div ref={bottom} />
       </div>
       <form className="composer" onSubmit={(e) => { e.preventDefault(); send(); }}>
-        <button type="button" onClick={newConversation} disabled={busy} title="Start a new conversation">New</button>
+        <button type="button" onClick={clearChat} disabled={busy} title="Clear chat messages and start a fresh conversation">
+          Clear chat
+        </button>
         <input value={input} onChange={(e) => setInput(e.target.value)} placeholder="Ask about courses, credits, plans, IIUC rules or your deadlines…"
           disabled={locked} maxLength={1000} />
         <MicButton disabled={locked}
