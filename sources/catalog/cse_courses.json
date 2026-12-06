@@ -1,0 +1,1181 @@
+{
+ "university": "International Islamic University Chittagong (IIUC)",
+ "program": "B.Sc. in Computer Science and Engineering (CSE)",
+ "source": "https://web.iiuc.ac.bd/program/cse",
+ "fetched": "2026-12-06",
+ "total_credits": 163,
+ "elective_credits_required": 12.0,
+ "notes": [
+  "Courses, credits and prerequisites are copied from the curriculum page. An empty prerequisite cell is stored as no prerequisite.",
+  "The page lists all 8th-semester courses together. CSE-4805, CSE-4822 and MGT-3601 are treated as required and the other 8th-semester courses as electives.",
+  "elective_credits_required = 99 CH of CSE courses (the page's Summary of Courses) - 87 CH of required CSE courses listed = 12 CH, i.e. three theory + lab elective pairs. The page does not state the elective rule; confirm it with the department.",
+  "The page says 163 CH. The listed rows add up to 166 CH: the university requirement rows give 16 CH where the Summary of Courses says 13, and semester 3 lists 11 courses / 24 CH where the semester summary says 10 / 21. So URED-2305 Comparative Religion (3 CH) is kept in the catalog but not counted: 151 required CH + 12 elective CH = 163 CH. The page does not say why; confirm with the department.",
+  "CSE-4827 lists MATH-3501 as its prerequisite, but no MATH-3501 appears in the curriculum."
+ ],
+ "courses": [
+  {
+   "code": "CSE-1121",
+   "title": "Computer Programming I",
+   "credits": 3.0,
+   "semester": 1,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-1122",
+   "title": "Computer Programming I Lab",
+   "credits": 1.5,
+   "semester": 1,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "lab"
+  },
+  {
+   "code": "EEE-1121",
+   "title": "Basic Electrical Engineering",
+   "credits": 3.0,
+   "semester": 1,
+   "prerequisites": [],
+   "category": "other_engineering",
+   "kind": "theory"
+  },
+  {
+   "code": "EEE-1122",
+   "title": "Basic Electrical Engineering Lab",
+   "credits": 1.5,
+   "semester": 1,
+   "prerequisites": [],
+   "category": "other_engineering",
+   "kind": "lab"
+  },
+  {
+   "code": "MATH-1107",
+   "title": "Mathematics I (Differential and Integral Calculus)",
+   "credits": 3.0,
+   "semester": 1,
+   "prerequisites": [],
+   "category": "math_stat",
+   "kind": "theory"
+  },
+  {
+   "code": "PHY-1101",
+   "title": "Physics I (Mechanics, Waves, Heat and Thermodynamics)",
+   "credits": 3.0,
+   "semester": 1,
+   "prerequisites": [],
+   "category": "basic_science",
+   "kind": "theory"
+  },
+  {
+   "code": "UREL-1106",
+   "title": "Advanced English",
+   "credits": 2.0,
+   "semester": 1,
+   "prerequisites": [],
+   "category": "university_requirement",
+   "kind": "theory"
+  },
+  {
+   "code": "UREM-1101",
+   "title": "Text of Ethics and Morality",
+   "credits": 1.0,
+   "semester": 1,
+   "prerequisites": [],
+   "category": "university_requirement",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-1221",
+   "title": "Computer Programming II",
+   "credits": 3.0,
+   "semester": 2,
+   "prerequisites": [
+    "CSE-1121"
+   ],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-1222",
+   "title": "Computer Programming II Lab",
+   "credits": 1.5,
+   "semester": 2,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-1223",
+   "title": "Discrete Mathematics",
+   "credits": 3.0,
+   "semester": 2,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-1230",
+   "title": "Competitive Programming I",
+   "credits": 1.0,
+   "semester": 2,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "EEE-1221",
+   "title": "Electronics",
+   "credits": 3.0,
+   "semester": 2,
+   "prerequisites": [
+    "EEE-1121"
+   ],
+   "category": "other_engineering",
+   "kind": "theory"
+  },
+  {
+   "code": "EEE-1222",
+   "title": "Electronics Lab",
+   "credits": 1.5,
+   "semester": 2,
+   "prerequisites": [],
+   "category": "other_engineering",
+   "kind": "lab"
+  },
+  {
+   "code": "MATH-1207",
+   "title": "Mathematics II (Geometry and Differential Equations)",
+   "credits": 3.0,
+   "semester": 2,
+   "prerequisites": [
+    "MATH-1107"
+   ],
+   "category": "math_stat",
+   "kind": "theory"
+  },
+  {
+   "code": "PHY-1201",
+   "title": "Physics II (Electromagnetism, Optics and Modern Physics)",
+   "credits": 3.0,
+   "semester": 2,
+   "prerequisites": [
+    "PHY-1101"
+   ],
+   "category": "basic_science",
+   "kind": "theory"
+  },
+  {
+   "code": "PHY-1204",
+   "title": "Physics II Lab (Electromagnetism, Optics and Modern Physics)",
+   "credits": 1.5,
+   "semester": 2,
+   "prerequisites": [],
+   "category": "basic_science",
+   "kind": "lab"
+  },
+  {
+   "code": "URED-1201",
+   "title": "Basic Principles of Islam (‘Aqidah + ‘Ibadah))",
+   "credits": 2.0,
+   "semester": 2,
+   "prerequisites": [],
+   "category": "university_requirement",
+   "kind": "theory"
+  },
+  {
+   "code": "CHEM-2301",
+   "title": "Chemistry",
+   "credits": 3.0,
+   "semester": 3,
+   "prerequisites": [],
+   "category": "basic_science",
+   "kind": "theory"
+  },
+  {
+   "code": "CHEM-2304",
+   "title": "Chemistry Lab",
+   "credits": 1.5,
+   "semester": 3,
+   "prerequisites": [],
+   "category": "basic_science",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-2321",
+   "title": "Data Structures",
+   "credits": 3.0,
+   "semester": 3,
+   "prerequisites": [
+    "CSE-1121"
+   ],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-2322",
+   "title": "Data Structures Lab",
+   "credits": 1.0,
+   "semester": 3,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-2323",
+   "title": "Digital Logic Design",
+   "credits": 3.0,
+   "semester": 3,
+   "prerequisites": [
+    "EEE-1121"
+   ],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-2324",
+   "title": "Digital Logic Design Lab",
+   "credits": 1.5,
+   "semester": 3,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-2340",
+   "title": "Software Development I",
+   "credits": 2.0,
+   "semester": 3,
+   "prerequisites": [
+    "CSE-1221"
+   ],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "MATH-2307",
+   "title": "Mathematics III (Matrices, Linear System of Equations and Vector Analysis)",
+   "credits": 3.0,
+   "semester": 3,
+   "prerequisites": [
+    "MATH-1207"
+   ],
+   "category": "math_stat",
+   "kind": "theory"
+  },
+  {
+   "code": "STAT-2311",
+   "title": "Probability and Statistics",
+   "credits": 2.0,
+   "semester": 3,
+   "prerequisites": [],
+   "category": "math_stat",
+   "kind": "theory"
+  },
+  {
+   "code": "URED-2302",
+   "title": "Sciences of Quran and Hadith",
+   "credits": 1.0,
+   "semester": 3,
+   "prerequisites": [],
+   "category": "university_requirement",
+   "kind": "theory"
+  },
+  {
+   "code": "URED-2305",
+   "title": "Comparative Religion",
+   "credits": 3.0,
+   "semester": 3,
+   "prerequisites": [],
+   "category": "not_counted",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-2421",
+   "title": "Computer Algorithms",
+   "credits": 3.0,
+   "semester": 4,
+   "prerequisites": [
+    "CSE-2321"
+   ],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-2422",
+   "title": "Computer Algorithms Lab",
+   "credits": 1.0,
+   "semester": 4,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-2423",
+   "title": "Database Management Systems",
+   "credits": 3.0,
+   "semester": 4,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-2424",
+   "title": "Database Management Systems Lab",
+   "credits": 1.5,
+   "semester": 4,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-2425",
+   "title": "Theory of Computing",
+   "credits": 2.0,
+   "semester": 4,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-2430",
+   "title": "Competitive Programming II",
+   "credits": 1.0,
+   "semester": 4,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "EEE-2421",
+   "title": "Electrical Drives and Instrumentation",
+   "credits": 2.0,
+   "semester": 4,
+   "prerequisites": [
+    "EEE-1221"
+   ],
+   "category": "other_engineering",
+   "kind": "theory"
+  },
+  {
+   "code": "EEE-2422",
+   "title": "Electrical Drives and Instrumentation Lab",
+   "credits": 1.0,
+   "semester": 4,
+   "prerequisites": [],
+   "category": "other_engineering",
+   "kind": "lab"
+  },
+  {
+   "code": "GEBL-2401",
+   "title": "Bangla Language and Literature",
+   "credits": 2.0,
+   "semester": 4,
+   "prerequisites": [],
+   "category": "university_requirement",
+   "kind": "theory"
+  },
+  {
+   "code": "MATH-2407",
+   "title": "Mathematics IV (Complex Variable, Fourier Analysis and Z-transform)",
+   "credits": 3.0,
+   "semester": 4,
+   "prerequisites": [
+    "MATH-2307"
+   ],
+   "category": "math_stat",
+   "kind": "theory"
+  },
+  {
+   "code": "ME-2412",
+   "title": "Engineering Drawing Lab",
+   "credits": 1.0,
+   "semester": 4,
+   "prerequisites": [],
+   "category": "other_engineering",
+   "kind": "lab"
+  },
+  {
+   "code": "ACC-2401",
+   "title": "Financial and Managerial Accounting",
+   "credits": 2.0,
+   "semester": 4,
+   "prerequisites": [],
+   "category": "interdisciplinary",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-3521",
+   "title": "Computer Architecture",
+   "credits": 3.0,
+   "semester": 5,
+   "prerequisites": [
+    "CSE-2323"
+   ],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-3523",
+   "title": "Microprocessors, Microcontrollers and Embedded Systems",
+   "credits": 3.0,
+   "semester": 5,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-3524",
+   "title": "Microprocessors, Microcontrollers and Embedded Systems Lab",
+   "credits": 1.0,
+   "semester": 5,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-3525",
+   "title": "Data Communication",
+   "credits": 3.0,
+   "semester": 5,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-3527",
+   "title": "Compiler",
+   "credits": 3.0,
+   "semester": 5,
+   "prerequisites": [
+    "CSE-2425"
+   ],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-3528",
+   "title": "Compiler Lab",
+   "credits": 1.0,
+   "semester": 5,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-3529",
+   "title": "Systems Analysis and Design",
+   "credits": 3.0,
+   "semester": 5,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-3532",
+   "title": "Tools and Technologies for Internet Programming",
+   "credits": 2.0,
+   "semester": 5,
+   "prerequisites": [
+    "CSE-1222"
+   ],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "URED-3503",
+   "title": "Political Thoughts and Social Behavior",
+   "credits": 1.0,
+   "semester": 5,
+   "prerequisites": [],
+   "category": "university_requirement",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-3631",
+   "title": "Operating Systems",
+   "credits": 3.0,
+   "semester": 6,
+   "prerequisites": [
+    "CSE-3521"
+   ],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-3632",
+   "title": "Operating Systems Lab",
+   "credits": 1.0,
+   "semester": 6,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-3633",
+   "title": "Computer Networks",
+   "credits": 3.0,
+   "semester": 6,
+   "prerequisites": [
+    "CSE-3525"
+   ],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-3634",
+   "title": "Computer Networks Lab",
+   "credits": 1.5,
+   "semester": 6,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-3635",
+   "title": "Artificial Intelligence",
+   "credits": 3.0,
+   "semester": 6,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-3636",
+   "title": "Artificial Intelligence Lab",
+   "credits": 1.0,
+   "semester": 6,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-3637",
+   "title": "Software Engineering",
+   "credits": 3.0,
+   "semester": 6,
+   "prerequisites": [
+    "CSE-3529"
+   ],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-3638",
+   "title": "Software Engineering Lab",
+   "credits": 0.75,
+   "semester": 6,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-3640",
+   "title": "Software Development II Lab",
+   "credits": 0.75,
+   "semester": 6,
+   "prerequisites": [
+    "CSE-3532"
+   ],
+   "category": "cse_core",
+   "kind": "lab"
+  },
+  {
+   "code": "URED-3604",
+   "title": "Life and Teachings of Prophet Muhammad (SAAS)",
+   "credits": 1.0,
+   "semester": 6,
+   "prerequisites": [],
+   "category": "university_requirement",
+   "kind": "theory"
+  },
+  {
+   "code": "GEHE-3601",
+   "title": "History of the Emergence of Bangladesh",
+   "credits": 2.0,
+   "semester": 6,
+   "prerequisites": [],
+   "category": "university_requirement",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4708",
+   "title": "Field Work",
+   "credits": 1.0,
+   "semester": 7,
+   "prerequisites": [],
+   "category": "fieldwork_project_viva",
+   "kind": "fieldwork"
+  },
+  {
+   "code": "CSE-4741",
+   "title": "Computer Graphics",
+   "credits": 3.0,
+   "semester": 7,
+   "prerequisites": [
+    "MATH-2307"
+   ],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4742",
+   "title": "Computer Graphics Lab",
+   "credits": 1.0,
+   "semester": 7,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4743",
+   "title": "Computer Security",
+   "credits": 2.0,
+   "semester": 7,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4744",
+   "title": "Computer Security Lab",
+   "credits": 1.0,
+   "semester": 7,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4745",
+   "title": "Numerical Methods",
+   "credits": 2.0,
+   "semester": 7,
+   "prerequisites": [
+    "CSE-1121"
+   ],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4746",
+   "title": "Numerical Methods Lab",
+   "credits": 1.0,
+   "semester": 7,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4747",
+   "title": "Mathematical Analysis for Computer Science",
+   "credits": 3.0,
+   "semester": 7,
+   "prerequisites": [
+    "STAT-2311"
+   ],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4750",
+   "title": "Technical Writing and Presentation",
+   "credits": 1.0,
+   "semester": 7,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4800",
+   "title": "Project / Thesis",
+   "credits": 4.0,
+   "semester": 7,
+   "prerequisites": [],
+   "category": "fieldwork_project_viva",
+   "kind": "project"
+  },
+  {
+   "code": "ECON-3501",
+   "title": "Principles of Economics",
+   "credits": 2.0,
+   "semester": 7,
+   "prerequisites": [],
+   "category": "interdisciplinary",
+   "kind": "theory"
+  },
+  {
+   "code": "URIH-4701",
+   "title": "A Survey of Islamic History and Culture",
+   "credits": 1.0,
+   "semester": 7,
+   "prerequisites": [],
+   "category": "university_requirement",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4805",
+   "title": "Social, Professional and Ethical Issues in Computing",
+   "credits": 2.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_core",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4819",
+   "title": "Special Topic on Computer Science and Engineering",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4820",
+   "title": "Special Topic on Computer Science and Engineering Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4822",
+   "title": "General Viva",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "fieldwork_project_viva",
+   "kind": "viva"
+  },
+  {
+   "code": "CSE-4823",
+   "title": "Fault Tolerant System",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [
+    "CSE-3521"
+   ],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4824",
+   "title": "Fault Tolerant System Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4825",
+   "title": "Basic Graph Theory",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [
+    "CSE-2321"
+   ],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4826",
+   "title": "Basic Graph Theory Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4827",
+   "title": "Simulation and Modeling",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [
+    "MATH-3501"
+   ],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4828",
+   "title": "Simulation and Modeling Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4839",
+   "title": "Digital System Design",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4840",
+   "title": "Digital System Design Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4843",
+   "title": "Decision Support System and Expert System",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4844",
+   "title": "Decision Support System Expert System Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4845",
+   "title": "Distributed Database",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4846",
+   "title": "Distributed Database Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4847",
+   "title": "Software Project Management",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4848",
+   "title": "Software Project Management Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4849",
+   "title": "Software Quality Assurance",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4850",
+   "title": "Software Quality Assurance Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4851",
+   "title": "Wireless and Mobile Communication",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4852",
+   "title": "Wireless and Mobile Communication Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4853",
+   "title": "Optical Fiber Communication",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4854",
+   "title": "Optical Fiber Communication Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4855",
+   "title": "Communication Engineering",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4856",
+   "title": "Communication Engineering Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4857",
+   "title": "VLSI Design",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4858",
+   "title": "VLSI Design Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4859",
+   "title": "Real Time Embedded Systems",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4860",
+   "title": "Real Time Embedded Systems Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4861",
+   "title": "Multimedia Theory",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4862",
+   "title": "Multimedia Theory Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4863",
+   "title": "Digital Signal Processing",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4864",
+   "title": "Digital Signal Processing Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4865",
+   "title": "Bioinformatics",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4866",
+   "title": "Bioinformatics Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4867",
+   "title": "Speech and Language Processing",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4868",
+   "title": "Speech and Language Processing Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4869",
+   "title": "Geographical Information System",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4870",
+   "title": "Geographical Information System Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4871",
+   "title": "Neural Network and Fuzzy System",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4872",
+   "title": "Neural Network and Fuzzy System Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4873",
+   "title": "Computer Vision and Robotics",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4874",
+   "title": "Computer Vision and Robotics Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4875",
+   "title": "Pattern Recognition and Image Processing",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4876",
+   "title": "Pattern Recognition and Image Processing Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4877",
+   "title": "Machine Learning and Data Mining",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4878",
+   "title": "Machine Learning and Data Mining Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "CSE-4879",
+   "title": "Computer Interfacing",
+   "credits": 3.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "theory"
+  },
+  {
+   "code": "CSE-4880",
+   "title": "Computer Interfacing Lab",
+   "credits": 1.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "cse_elective",
+   "kind": "lab"
+  },
+  {
+   "code": "MGT-3601",
+   "title": "Industrial Management",
+   "credits": 2.0,
+   "semester": 8,
+   "prerequisites": [],
+   "category": "interdisciplinary",
+   "kind": "theory"
+  }
+ ]
+}

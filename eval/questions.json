@@ -1,0 +1,497 @@
+[
+ {
+  "profile": "P1_first_year",
+  "question": "How many credit hours can I register next semester?",
+  "reference": "24 credit hours (GPA 2.75 to less than 3.50, last GPA 3.1).",
+  "source": "RULES 3.3",
+  "kind": "fact",
+  "id": "Q01",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P1_first_year",
+  "question": "What is my current CGPA?",
+  "reference": "3.25.",
+  "source": "RULES 7.3",
+  "kind": "fact",
+  "id": "Q02",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P1_first_year",
+  "question": "How many credit hours have I earned and how many are left to graduate?",
+  "reference": "40.5 earned, 122.5 remaining of 163.",
+  "source": "CURRICULUM",
+  "kind": "fact",
+  "id": "Q03",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P1_first_year",
+  "question": "Which courses do I have to retake?",
+  "reference": "None: no failed course.",
+  "source": "RULES 7.1",
+  "kind": "fact",
+  "id": "Q04",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P1_first_year",
+  "question": "What CGPA do I need to graduate?",
+  "reference": "2.50.",
+  "source": "CURRICULUM (Grading: minimum CGPA 2.50 for the degree); RULES 8.1.3 (2.00 if admitted before Autumn 2017)",
+  "kind": "fact",
+  "id": "Q05",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P1_first_year",
+  "question": "Can I take CSE-2321 (Data Structures) next semester?",
+  "reference": "Yes: all prerequisites passed.",
+  "source": "CURRICULUM (Prerequisite column)",
+  "kind": "fact",
+  "id": "Q06",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P1_first_year",
+  "question": "Can I take CSE-3631 (Operating Systems) next semester?",
+  "reference": "No: prerequisite not passed: CSE-3521.",
+  "source": "CURRICULUM (Prerequisite column)",
+  "kind": "fact",
+  "id": "Q07",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P1_first_year",
+  "question": "Plan my courses for next semester.",
+  "reference": "Any plan within 24 credit hours that respects prerequisites and the 3.4 restriction.",
+  "source": "RULES 3.3, 3.4; CURRICULUM",
+  "kind": "plan",
+  "id": "Q08",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "How many credit hours can I register next semester?",
+  "reference": "20 credit hours (GPA 2.00 to less than 2.25, last GPA 2.1).",
+  "source": "RULES 3.3",
+  "kind": "fact",
+  "id": "Q09",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "What is my current CGPA?",
+  "reference": "2.86.",
+  "source": "RULES 7.3",
+  "kind": "fact",
+  "id": "Q10",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "How many credit hours have I earned and how many are left to graduate?",
+  "reference": "58.5 earned, 104.5 remaining of 163.",
+  "source": "CURRICULUM",
+  "kind": "fact",
+  "id": "Q11",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "Which courses do I have to retake?",
+  "reference": "CSE-2321",
+  "source": "RULES 7.1",
+  "kind": "fact",
+  "id": "Q12",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "What CGPA do I need to graduate?",
+  "reference": "2.50.",
+  "source": "CURRICULUM (Grading: minimum CGPA 2.50 for the degree); RULES 8.1.3 (2.00 if admitted before Autumn 2017)",
+  "kind": "fact",
+  "id": "Q13",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "Can I take CSE-2423 (Database Management Systems) next semester?",
+  "reference": "Yes: no prerequisite.",
+  "source": "CURRICULUM (Prerequisite column)",
+  "kind": "fact",
+  "id": "Q14",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "Can I take CSE-2421 (Computer Algorithms) next semester?",
+  "reference": "No: prerequisite not passed: CSE-2321.",
+  "source": "CURRICULUM (Prerequisite column)",
+  "kind": "fact",
+  "id": "Q15",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "Plan my courses for next semester.",
+  "reference": "Any plan within 20 credit hours that respects prerequisites and the 3.4 restriction, with CSE-2321 retaken first.",
+  "source": "RULES 3.3, 3.4; CURRICULUM",
+  "kind": "plan",
+  "id": "Q16",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P3_strong",
+  "question": "How many credit hours can I register next semester?",
+  "reference": "28 credit hours (GPA 3.75 or above, last GPA 3.8).",
+  "source": "RULES 3.3",
+  "kind": "fact",
+  "id": "Q17",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P3_strong",
+  "question": "What is my current CGPA?",
+  "reference": "3.5.",
+  "source": "RULES 7.3",
+  "kind": "fact",
+  "id": "Q18",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P3_strong",
+  "question": "How many credit hours have I earned and how many are left to graduate?",
+  "reference": "104 earned, 59 remaining of 163.",
+  "source": "CURRICULUM",
+  "kind": "fact",
+  "id": "Q19",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P3_strong",
+  "question": "Which courses do I have to retake?",
+  "reference": "None: no failed course.",
+  "source": "RULES 7.1",
+  "kind": "fact",
+  "id": "Q20",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P3_strong",
+  "question": "What CGPA do I need to graduate?",
+  "reference": "2.50.",
+  "source": "CURRICULUM (Grading: minimum CGPA 2.50 for the degree); RULES 8.1.3 (2.00 if admitted before Autumn 2017)",
+  "kind": "fact",
+  "id": "Q21",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P3_strong",
+  "question": "Can I take CSE-3631 (Operating Systems) next semester?",
+  "reference": "Yes: all prerequisites passed.",
+  "source": "CURRICULUM (Prerequisite column)",
+  "kind": "fact",
+  "id": "Q22",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P3_strong",
+  "question": "Can I take CSE-4805 (Social, Professional and Ethical Issues in Computing) next semester?",
+  "reference": "Yes: no prerequisite.",
+  "source": "CURRICULUM (Prerequisite column)",
+  "kind": "fact",
+  "id": "Q23",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P3_strong",
+  "question": "Plan my courses for next semester.",
+  "reference": "Any plan within 28 credit hours that respects prerequisites and the 3.4 restriction.",
+  "source": "RULES 3.3, 3.4; CURRICULUM",
+  "kind": "plan",
+  "id": "Q24",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P4_struggling",
+  "question": "How many credit hours can I register next semester?",
+  "reference": "12 credit hours (GPA below 1.70, last GPA 1.6).",
+  "source": "RULES 3.3",
+  "kind": "fact",
+  "id": "Q25",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P4_struggling",
+  "question": "What is my current CGPA?",
+  "reference": "2.09.",
+  "source": "RULES 7.3",
+  "kind": "fact",
+  "id": "Q26",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P4_struggling",
+  "question": "How many credit hours have I earned and how many are left to graduate?",
+  "reference": "78 earned, 85 remaining of 163.",
+  "source": "CURRICULUM",
+  "kind": "fact",
+  "id": "Q27",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P4_struggling",
+  "question": "Which courses do I have to retake?",
+  "reference": "CSE-2421, MATH-2407",
+  "source": "RULES 7.1",
+  "kind": "fact",
+  "id": "Q28",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P4_struggling",
+  "question": "What CGPA do I need to graduate?",
+  "reference": "2.50.",
+  "source": "CURRICULUM (Grading: minimum CGPA 2.50 for the degree); RULES 8.1.3 (2.00 if admitted before Autumn 2017)",
+  "kind": "fact",
+  "id": "Q29",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P4_struggling",
+  "question": "Can I take CSE-2423 (Database Management Systems) next semester?",
+  "reference": "Yes: already passed with C; it may be retaken once for improvement (RULES 5.3).",
+  "source": "CURRICULUM (Prerequisite column)",
+  "kind": "fact",
+  "id": "Q30",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P4_struggling",
+  "question": "Can I take CSE-3529 (Systems Analysis and Design) next semester?",
+  "reference": "Yes: no prerequisite.",
+  "source": "CURRICULUM (Prerequisite column)",
+  "kind": "fact",
+  "id": "Q31",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P4_struggling",
+  "question": "Plan my courses for next semester.",
+  "reference": "Any plan within 12 credit hours that respects prerequisites and the 3.4 restriction, with CSE-2421, MATH-2407 retaken first.",
+  "source": "RULES 3.3, 3.4; CURRICULUM",
+  "kind": "plan",
+  "id": "Q32",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P5_near_graduation",
+  "question": "How many credit hours can I register next semester?",
+  "reference": "24 credit hours (GPA 2.75 to less than 3.50, last GPA 3.3).",
+  "source": "RULES 3.3",
+  "kind": "fact",
+  "id": "Q33",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P5_near_graduation",
+  "question": "What is my current CGPA?",
+  "reference": "3.25.",
+  "source": "RULES 7.3",
+  "kind": "fact",
+  "id": "Q34",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P5_near_graduation",
+  "question": "How many credit hours have I earned and how many are left to graduate?",
+  "reference": "146 earned, 17 remaining of 163.",
+  "source": "CURRICULUM",
+  "kind": "fact",
+  "id": "Q35",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P5_near_graduation",
+  "question": "Which courses do I have to retake?",
+  "reference": "None: no failed course.",
+  "source": "RULES 7.1",
+  "kind": "fact",
+  "id": "Q36",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P5_near_graduation",
+  "question": "What CGPA do I need to graduate?",
+  "reference": "2.00.",
+  "source": "CURRICULUM (Grading: minimum CGPA 2.50 for the degree); RULES 8.1.3 (2.00 if admitted before Autumn 2017)",
+  "kind": "fact",
+  "id": "Q37",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P5_near_graduation",
+  "question": "Can I take CSE-4805 (Social, Professional and Ethical Issues in Computing) next semester?",
+  "reference": "Yes: no prerequisite.",
+  "source": "CURRICULUM (Prerequisite column)",
+  "kind": "fact",
+  "id": "Q38",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P5_near_graduation",
+  "question": "Can I take CSE-4800 (Project / Thesis) next semester?",
+  "reference": "No: already passed with B+; only B- or below can be improved (RULES 5.3).",
+  "source": "CURRICULUM (Prerequisite column)",
+  "kind": "fact",
+  "id": "Q39",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P5_near_graduation",
+  "question": "Plan my courses for next semester.",
+  "reference": "Any plan within 24 credit hours that respects prerequisites and the 3.4 restriction.",
+  "source": "RULES 3.3, 3.4; CURRICULUM",
+  "kind": "plan",
+  "id": "Q40",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "If I got a C in a course, can I retake it to improve the grade?",
+  "reference": "Yes. Improvement is allowed for a grade of B- or below down to a pass, within two consecutive semesters, at most two courses per semester, paying the full tuition fee; the higher grade counts.",
+  "source": "RULES 5.3",
+  "kind": "policy",
+  "id": "Q41",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "How many courses can I take for grade improvement in one semester?",
+  "reference": "At most two courses per semester, and they are not counted in the workload.",
+  "source": "RULES 5.3.5",
+  "kind": "policy",
+  "id": "Q42",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "What happens if my attendance in a course is 65%?",
+  "reference": "Between 60% and 70% attendance the student is Non-Collegiate and must pay Tk. 500 per course to sit the final.",
+  "source": "RULES 2.1",
+  "kind": "policy",
+  "id": "Q43",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "What happens if my attendance in a course is below 60%?",
+  "reference": "The student is Dis-Collegiate, barred from that course's final exam, and gets an F.",
+  "source": "RULES 2.1",
+  "kind": "policy",
+  "id": "Q44",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "What grade do I get if I miss a final exam without a valid reason?",
+  "reference": "X, which counts as F.",
+  "source": "RULES 2.1",
+  "kind": "policy",
+  "id": "Q45",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "Until when can I add or drop courses?",
+  "reference": "Within the first week of the semester, using the Add & Drop form, recommended by the academic advisor and approved by the Head of the Department.",
+  "source": "RULES 3.6",
+  "kind": "policy",
+  "id": "Q46",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "When can I withdraw from a course, and is there a minimum load?",
+  "reference": "Right after the mid-term (weeks 9 to 10); the load after withdrawal must not fall below 12 credit hours. Withdrawn courses get W.",
+  "source": "RULES 3.7",
+  "kind": "policy",
+  "id": "Q47",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "What is the maximum number of semesters to finish the B.Sc.?",
+  "reference": "12 semesters for an honours program (8 normally), including dropped semesters.",
+  "source": "RULES 3.8, 8.1.5",
+  "kind": "policy",
+  "id": "Q48",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "When is a student academically dismissed?",
+  "reference": "When they fail all courses in 3 consecutive semesters with CGPA below 2, or fail a course a fourth time with CGPA below 2 (or breach university regulations).",
+  "source": "RULES 10.1",
+  "kind": "policy",
+  "id": "Q49",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "How many credits can a re-admitted student take?",
+  "reference": "Normally at most 12 credit hours, more only with approval of the Head/Dean on the advisor's recommendation; they must get GPA 2.00 in the first semester after re-admission.",
+  "source": "RULES 8.2",
+  "kind": "policy",
+  "id": "Q50",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "What minimum grade does a course need for credit transfer from another university?",
+  "reference": "At least B (or 55%).",
+  "source": "RULES 15.2.1; CREDIT_TRANSFER",
+  "kind": "policy",
+  "id": "Q51",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "What share of courses can be claimed through credit transfer?",
+  "reference": "At most 50% of the courses.",
+  "source": "RULES 15.2.1",
+  "kind": "policy",
+  "id": "Q52",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "I have a sibling studying at IIUC. Do I get a waiver?",
+  "reference": "Yes, each sibling gets a 20% waiver on the tuition fee only, if both register on time and submit the siblings form.",
+  "source": "FEES_WAIVER",
+  "kind": "policy",
+  "id": "Q53",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "How long do I have to apply for re-evaluation of an exam script, and what does it cost?",
+  "reference": "Within 15 days of the result, with a fee of Tk. 500 per paper.",
+  "source": "RULES 6",
+  "kind": "policy",
+  "id": "Q54",
+  "advisor_checked": false
+ },
+ {
+  "profile": "P2_failed_core",
+  "question": "Make me a plan to graduate, starting next semester.",
+  "reference": "A semester-by-semester plan that retakes CSE-2321 first and respects every rule.",
+  "source": "RULES 3.3, 3.4, 5.3; CURRICULUM",
+  "kind": "plan",
+  "id": "Q55",
+  "advisor_checked": false
+ }
+]
