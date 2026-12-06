@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: unimate-api
+    runtime: python
+    plan: starter
+    buildCommand: uv sync --frozen && uv cache prune --ci
+    startCommand: uv run uvicorn api:app --host 0.0.0.0 --port $PORT --workers 1
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: FRONTEND_ORIGINS
+        value: https://unimate-frontend.onrender.com
+    disk:
+      name: unimate-state
+      mountPath: /opt/render/project/src/.state
+      sizeGB: 1
+
+  - type: web
+    name: unimate-frontend
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: VITE_API_URL
+        value: https://unimate-api.onrender.com

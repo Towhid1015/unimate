@@ -1,4 +1,4 @@
-export const API = "http://localhost:8000";
+export const API = import.meta.env.VITE_API_URL || "http://localhost:8000";
 
 export type Grade = "A+" | "A" | "A-" | "B+" | "B" | "B-" | "C+" | "C" | "D" | "F" | "X" | "Y";
 export const GRADES: Grade[] = ["A+", "A", "A-", "B+", "B", "B-", "C+", "C", "D", "F", "X", "Y"];

@@ -56,6 +56,25 @@ uv run uvicorn api:app --port 8000      # ONE worker: embedded Qdrant locks its 
 cd frontend && npm run dev              # http://localhost:5173
 ```
 
+## Deploy to Render
+
+The root `render.yaml` defines the FastAPI API and the Vite frontend as separate Render services.
+Connect the repository to Render and deploy the Blueprint. The API uses one worker and a persistent
+disk for Qdrant and SQLite state. Persistent disks require a paid Render web-service plan.
+
+Set `GEMINI_API_KEY` in the API service's Environment settings; add `GROQ_API_KEY` as an optional
+fallback. Never commit `.env` or put API keys in `render.yaml`.
+
+On the first deployment, open the API service Shell and run:
+
+```bash
+uv run python ingest.py --reset
+```
+
+This builds the handbook search index on the persistent disk. The configured service URLs assume
+the Render service names `unimate-api` and `unimate-frontend`; if Render assigns different URLs,
+update `VITE_API_URL` on the frontend and `FRONTEND_ORIGINS` on the API, then redeploy.
+
 ## Tests and evaluation
 
 ```bash

@@ -1,10 +1,11 @@
 """FastAPI server in front of the agent. Run with ONE worker (embedded Qdrant locks its folder):
 
-    uv run uvicorn api:app --port 8000
+    uv run uvicorn api:app --host 0.0.0.0 --port 8000
 
 Plain `def` endpoints and the sync graph. The graph and its checkpointer are opened once at startup. The My
 Record page reads and writes profiles.py directly; chat changes the record only after the student approves.
 """
+import os
 import uuid
 from contextlib import asynccontextmanager
 from typing import Literal
@@ -34,7 +35,8 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(title="UniMate", lifespan=lifespan)
-app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+origins = os.getenv("FRONTEND_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173")
+app.add_middleware(CORSMiddleware, allow_origins=[origin.strip() for origin in origins.split(",") if origin.strip()],
                    allow_methods=["*"], allow_headers=["*"])
 
 UserId = Field(min_length=1, max_length=64)
